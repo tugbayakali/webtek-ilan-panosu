@@ -149,3 +149,32 @@ footer {
   border-top: 1px solid var(--kenarlik);
   margin-top: 2rem;
 }
+
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+#ilanlar li {
+  background-color: var(--kart-arka);
+  border: 1px solid var(--kenarlik);
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#ilanlar h3 {
+  margin: 0;
+  color: var(--ana);
+  font-size: 1.15rem;
+}
+
+#ilanlar p {
+  margin: 0;
+}
